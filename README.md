@@ -1,32 +1,19 @@
 # Hi, I'm Ashraful.
 
-**Forward Deployed Engineer · Product Design Engineer · Full-Stack Software Engineer**
+I'm a full-stack software engineer from Dhaka, Bangladesh, and my work sits somewhere between forward deployed engineering and product design. For the past four years I've worked on products from the first conversation to the production server. I'm most useful when the problem is still unclear and someone has to work out what to build, build it, and keep it running.
 
-I'm a software engineer from Dhaka, Bangladesh. For the past four years I've been building software that cuts down paperwork, waiting and manual work. I like to sit close to the people who will use it, understand what slows them down, and then design and build the fix.
+Most of my engineering time goes into [0ne Academy](https://0neacademy.org/), a live learning platform for students in Bangladesh. I work across the whole system: the Go backend, the web apps, the Flutter app for mobile and desktop, and the servers they run on. You can see it in [Classroom](https://classroom.0neacademy.org/) and [Community](https://community.0neacademy.org/).
 
-At [Care Guide](https://careguidebd.com/), I'm a full-stack engineer on the Dhaka team that runs back-office operations for [Cottage Home Care](https://cottagehomecare.com/), a home care provider in the United States. Behind every home visit there is a lot of scheduling, documentation and coordination. My job is to build software that makes that work easier for the team.
+As the platform grew, I split it into separate apps but kept all the data and rules in one backend. Each app can change without breaking the others, and students still sign in only once. For live classes, video goes through a media network and our own server only runs the room. That keeps the cost low, and a student who loses connection can get back into the class in seconds.
 
-Closer to home, I develop the [0ne Academy](https://0neacademy.org/) platform, where students in Bangladesh learn live from real teachers. It has grown from one website into a family of apps:
+Not every choice was right the first time. We first ran the public site and the live classes on a serverless platform, and pages started failing under load. I measured it, found that rendering a page needed more CPU time than our plan allowed, and moved both to our own server. I like simple systems, and that is mostly because I'm the one who has to fix them.
 
-- **[Classroom](https://classroom.0neacademy.org/)** is where students find a teacher, compare batches and enroll. They can pay with bKash, Nagad, Rocket or card.
-- **Live** is the class itself, right in the browser. A teacher and up to 20 students get video, screen sharing, a whiteboard, chat and raise hand.
-- **Dashboard** is where teachers run their batches and students follow their classes, with posts, schedules, group chat and notifications.
-- **[Community](https://community.0neacademy.org/)** is where students ask study questions in Bangla or English. It has subject spaces, daily problems, events and private study groups.
-- **[Mobile and desktop apps](https://classroom.0neacademy.org/downloads)** bring the classroom to Android, macOS, Windows and Linux, all from one Flutter codebase.
-- **Admin** is the team's private back office for staff accounts, blog posts, events and internal chat.
+At [Care Guide](https://careguidebd.com/), I'm a full-stack engineer on the Dhaka team that runs back-office operations for [Cottage Home Care](https://cottagehomecare.com/), a home care provider in the United States. Our work supports people who care for patients at home, so the software has to be clear, correct and there when they need it.
 
-Behind all of them is one backend, which I wrote in Go. It handles the data, the rules, the chat and the live class rooms.
+I also work with startup founders who have an idea but no product yet. I've helped with paperless ticketing and event management systems. A big part of that job is deciding what to leave out of the first version.
 
-The live class taught me the most. Many students have a weak connection, so when someone drops in the middle of a lesson, the class has to bring them back on its own. One account also has to open every web app, and signing out of one has to sign you out of all of them. Nobody notices these things when they work, but everybody notices when they don't. I enjoy solving that kind of problem.
+I contribute to [Code ABC](https://codeabc.org/) and [Coding Foding](https://codingfoding.com/), which teach programming and software engineering in Bangla. Good engineers come from everywhere, and language shouldn't be what stops them.
 
-I also help startups turn early ideas into working products, from paperless ticketing to event management systems. Sometimes all we have at the start is one sentence from the founder. I enjoy that stage the most, because we get to work out together what the product should be.
+I mostly work with Go, TypeScript, Node.js, React, Next.js and Flutter, with PostgreSQL, MongoDB, Redis and Docker behind them. I also work with C and C++. Lately I've been spending my spare hours on distributed systems.
 
-Outside of work, I contribute to [Code ABC](https://codeabc.org/), which teaches web development, DevOps and cloud in Bangla, and to [Coding Foding](https://codingfoding.com/), where people learn algorithms, databases and system design by building real projects. Learning to code is hard enough without a language barrier, so I'm glad to be part of both.
-
-Most days I write Go or Node.js on the server, React, Next.js and TypeScript in the browser, and Flutter for mobile and desktop. I use WebSockets and WebRTC for real-time features, PostgreSQL, MongoDB and Redis for data, and Docker to ship it. I also work with C and C++, and I use Three.js and GSAP when a project needs animation or 3D. Lately I've been spending my spare hours on distributed systems.
-
-I try to understand the problem before I pick the tools. I keep the design as simple as I can, and I stay with a feature after launch, because that's when real people start using it.
-
-If you're hiring, or you have a hard problem or an unfinished idea, I'd like to hear about it.
-
-[Email](mailto:muhammad-ashraful@outlook.com) · [LinkedIn](https://www.linkedin.com/in/md-ashraful-alam-94b62a16b)
+If you're hiring, or you have a hard problem that needs an owner, I'd like to hear about it. You can reach me by [email](mailto:muhammad-ashraful@outlook.com) or on [LinkedIn](https://www.linkedin.com/in/md-ashraful-alam-94b62a16b).
