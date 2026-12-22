@@ -1,42 +1,15 @@
-# Md Ashraful Alam
+# Hi, I'm Ashraful.
 
-**Full-stack software engineer · Dhaka, Bangladesh**
+I'm a full-stack software engineer from Dhaka, Bangladesh. For the past four years, I've been building software that takes the paperwork, the queues, and the distance out of people's days.
 
-I build software that takes the paperwork, the queues, and the distance out of everyday work: live classrooms, paperless tickets, and back-office systems for home care.
+Some of that work crosses an ocean. At [Care Guide](https://careguidebd.com/), I'm a full-stack engineer on the Dhaka team that runs back-office operations for [Cottage Home Care](https://cottagehomecare.com/), a home care provider in the United States. Behind every home visit there is scheduling, documentation, and coordination, and good software keeps all of it out of the way of the people giving care.
 
-I have 4 years of experience across product companies and early-stage startups, usually taking an idea from first sketch to production.
+Some of it is closer to home. With [0ne Academy](https://0neacademy.org/), I'm helping build a place where students in Bangladesh can go from school to career. In [Classroom](https://classroom.0neacademy.org/), a teacher and a small batch of students meet live, with video, chat, and a shared whiteboard. In [Community](https://community.0neacademy.org/), a student stuck on a problem can ask in Bangla or English and get an answer from other students and teachers.
 
-## What I'm working on
+And some of it starts as a sentence in a founder's head. I work with startups to turn early ideas into working products, from paperless ticketing to event management systems. I enjoy that stage most: the problem is real, the answer is still open, and every decision shapes what the product becomes.
 
-### [Care Guide](https://careguidebd.com/) · Full-stack software engineer
+I'm comfortable across the whole stack. Most days that means Go or Node.js on the server, React and Next.js in the browser, PostgreSQL, MongoDB and Redis for data, and Docker to ship it. When a project calls for something more playful, I reach for Three.js and GSAP. Lately I've been spending my spare hours on distributed systems and Rust.
 
-Care Guide is the Dhaka-based back office for [Cottage Home Care](https://cottagehomecare.com/), a home care provider in the United States. I build software for a team that supports healthcare operations from the other side of the world.
+If you have a hard problem or an unfinished idea, I'd like to hear about it.
 
-### [0ne Academy](https://0neacademy.org/) · Product engineering
-
-A learning platform for students in Bangladesh, from school through to career.
-
-- **[Classroom](https://classroom.0neacademy.org/):** small-batch online classes with live audio, video, chat and a shared whiteboard, plus enrollment and payments.
-- **[Community](https://community.0neacademy.org/):** study Q&A in English and Bangla, with subject spaces, polls, daily problems and math support.
-- **Under the hood:** Next.js apps on a Go API, one sign-in across every product, WebRTC for live classes, and Docker deployments through GitHub Actions.
-
-## Startup work
-
-I help startups turn early product ideas into working software. Recent areas:
-
-- **Paperless ticketing:** digital tickets in place of printed ones.
-- **Event management:** tools for organizers to plan and run events.
-
-## Toolbox
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | Go, TypeScript, JavaScript, Python |
-| Backend | Node.js, NestJS, Express, FastAPI, GraphQL, WebSockets |
-| Frontend | React, Next.js, Tailwind CSS, Three.js, GSAP |
-| Data | PostgreSQL, MongoDB, MySQL, Redis |
-| Infrastructure | Docker, Nginx, GitHub Actions, Cloudflare, AWS |
-
-## Let's talk
-
-Have a product idea that needs an engineer? [Email me](mailto:muhammad-ashraful@outlook.com) or find me on [LinkedIn](https://www.linkedin.com/in/md-ashraful-alam-94b62a16b).
+[Email](mailto:muhammad-ashraful@outlook.com) · [LinkedIn](https://www.linkedin.com/in/md-ashraful-alam-94b62a16b)
